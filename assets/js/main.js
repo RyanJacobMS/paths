@@ -148,7 +148,7 @@ ${targetHtml}
 }
 const url = new URL(window.location.href);
 const params = new URLSearchParams(url.search);
-const levelIndex = parseInt(params.get('levelIndex'));
+const levelIndex = parseInt(params.get('levelIndex')) || 0;
 const puzzleHtml = parsePuzzle(levels[levelIndex]);
 document.getElementById('puzzle').outerHTML = puzzleHtml;
 function getCurrentAbsoluteCoords() {
