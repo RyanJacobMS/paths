@@ -378,6 +378,19 @@ if (level) {
                     }
                 }
             } else moveCursor(event.key);
+        } else {
+            quickSelectIndex = {
+                'q': 0,
+                'w': 1,
+                'e': 2,
+                'a': 3,
+                's': 4,
+                'd': 5,
+                'z': 6,
+                'x': 7,
+                'c': 8
+            }[event.key]
+            if (quickSelectIndex !== undefined) moveCursorTo(quickSelectIndex);
         }
     });
     let containingBlockOfDragStart = null;

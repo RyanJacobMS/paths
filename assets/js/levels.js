@@ -22,7 +22,7 @@ const levels = [
             non
             non
         `,
-        title: 'Arrows & Shift-Arrows'
+        title: 'Arrows, QWEASDZXC, Shift-Arrows'
     },
     {
         content: `
